@@ -1,0 +1,58 @@
+{
+  "alpha": [
+    256.0,
+    256.0,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+  ],
+  "beta": 4,
+  "dev_before": {
+    "micro_bpb": 2.362056803470458,
+    "domain_macro_bpb": 2.3497310884515215,
+    "domains": {
+      "article": 2.5333933679694107,
+      "dialogue": 2.2100892197155493,
+      "fiction": 2.3057106776696044
+    },
+    "targets": 38400,
+    "windows": 75
+  },
+  "dev_after": {
+    "micro_bpb": 2.3419446765509577,
+    "domain_macro_bpb": 2.33077172450125,
+    "domains": {
+      "article": 2.5120564200407447,
+      "dialogue": 2.1893904291392827,
+      "fiction": 2.290868324323723
+    },
+    "targets": 38400,
+    "windows": 75
+  },
+  "test_before": {
+    "micro_bpb": 2.415154448798962,
+    "domain_macro_bpb": 2.4196603010173736,
+    "domains": {
+      "article": 2.460501636232868,
+      "dialogue": 2.413241650540725,
+      "fiction": 2.385237616278528
+    },
+    "targets": 304572,
+    "windows": 303
+  },
+  "test_after": {
+    "micro_bpb": 2.392164890028639,
+    "domain_macro_bpb": 2.4018772820091314,
+    "domains": {
+      "article": 2.441474456187006,
+      "dialogue": 2.387802570279184,
+      "fiction": 2.376354819561204
+    },
+    "targets": 304572,
+    "windows": 303
+  }
+}

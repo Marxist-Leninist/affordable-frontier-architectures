@@ -1,0 +1,10 @@
+6b156905ae2ab0bc83ad575d0b279a74aa27f707a1edb5f19b43e4753f0ba6a9  ./benchmarks/cpu-v1-vs-cuda-v4.json
+5b1f8259d0157a179e4ae012458445c424a5db0f129da8004d0b898c4f3c3604  ./benchmarks/cpu-v1-vs-cuda-v5.json
+1b4a0f66b5dc2400dbac1c2966d3bc2e01a05850700d8aa3f0ab8f5b8ddcca9e  ./checkpoint/counts.cnt1.gz
+41ca617b6e70e7ca04d108ce6c6154ef87395fd1ecb023a88dee25d09802fadc  ./checkpoint/smoothing.json
+338220c2afa32f1e9182e5296ca55bae65f5e0eaa44d41f19a50653df6cc7e37  ./corpus-manifest.json
+bb541830e37929290a1db005c0fcc7aa95dbcb58b41df2c440c6a5752a7af72d  ./cpu/fit_batch.cpp
+788049f379c7a33dca76d678297a873f7267e63f9e70eb43e0383d4b0bb127ca  ./cpu/fit.cpp
+d47b685a9007254aad82b80a6f172062f0f77d26e5f299893bd69c1cd632abb9  ./cuda/fit_batch.cu
+a05c3ddcb50db9ed3859fa54c5ab796e4c4ad5dcaac62c7b65be77f97b781ee7  ./cuda/fit_cold.cu
+b113c3442f3e8e83531207b848cfd3299207f3ada082890d71b0f48554aaceeb  ./README.md
