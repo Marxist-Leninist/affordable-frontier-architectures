@@ -1,0 +1,4 @@
+{
+  "prompt": "scale every number by a factor of 3 from input into triple; sum the resulting values from triple as total; take the maximum value from input into peak; take the difference from total and peak into result; return result.",
+  "input_type": "list[int]"
+}

@@ -1,0 +1,98 @@
+{
+  "branch-v1-results.json": {
+    "fixtures_sha256": "eb01cd19a641b26551158985812170d0b595f0d4152b97083d9b579ac3714136",
+    "cases": 64,
+    "verifications_per_case": 12,
+    "metrics": {
+      "replay": {
+        "solved": 0,
+        "emitted": 64,
+        "wrong": 64
+      },
+      "linear": {
+        "solved": 0,
+        "emitted": 0,
+        "wrong": 0
+      },
+      "graph": {
+        "solved": 48,
+        "emitted": 48,
+        "wrong": 0
+      }
+    },
+    "unsupported_abstentions": 4,
+    "unsupported_total": 5
+  },
+  "branch-v2-results.json": {
+    "fixtures_sha256": "eb01cd19a641b26551158985812170d0b595f0d4152b97083d9b579ac3714136",
+    "cases": 64,
+    "verifications_per_case": 12,
+    "metrics": {
+      "replay": {
+        "solved": 0,
+        "emitted": 64,
+        "wrong": 64
+      },
+      "linear": {
+        "solved": 0,
+        "emitted": 0,
+        "wrong": 0
+      },
+      "graph": {
+        "solved": 48,
+        "emitted": 48,
+        "wrong": 0
+      }
+    },
+    "unsupported_abstentions": 5,
+    "unsupported_total": 5
+  },
+  "branch-results.json": {
+    "fixtures_sha256": "eb01cd19a641b26551158985812170d0b595f0d4152b97083d9b579ac3714136",
+    "cases": 64,
+    "verifications_per_case": 12,
+    "metrics": {
+      "replay": {
+        "solved": 0,
+        "emitted": 64,
+        "wrong": 64
+      },
+      "linear": {
+        "solved": 0,
+        "emitted": 0,
+        "wrong": 0
+      },
+      "graph": {
+        "solved": 64,
+        "emitted": 64,
+        "wrong": 0
+      }
+    },
+    "unsupported_abstentions": 5,
+    "unsupported_total": 5
+  },
+  "branch-fresh-results.json": {
+    "fixtures_sha256": "4b5235d9506805bc30799fa97414c7c43e5b1565d9bebcd0d18b6a141a59b58b",
+    "cases": 64,
+    "verifications_per_case": 12,
+    "metrics": {
+      "replay": {
+        "solved": 0,
+        "emitted": 64,
+        "wrong": 64
+      },
+      "linear": {
+        "solved": 0,
+        "emitted": 0,
+        "wrong": 0
+      },
+      "graph": {
+        "solved": 64,
+        "emitted": 64,
+        "wrong": 0
+      }
+    },
+    "unsupported_abstentions": 5,
+    "unsupported_total": 5
+  }
+}

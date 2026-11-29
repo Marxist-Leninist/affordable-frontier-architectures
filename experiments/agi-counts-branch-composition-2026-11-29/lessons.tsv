@@ -1,0 +1,27 @@
+demo_trim.py	strip whitespace at ends of each string; trim each entry; tidy surrounding spaces from every word	list[str]	list[str]	[v.strip() for v in x]
+demo_empty.py	drop empty strings; remove blanks; keep nonempty entries	list[str]	list[str]	[v for v in x if v]
+demo_lower.py	make each word lowercase; lower case strings; convert all letters to lowercase	list[str]	list[str]	[v.lower() for v in x]
+demo_unique.py	remove duplicate items; deduplicate while preserving first order; keep only first occurrences; discard repeated values	list[str]	list[str]	list(dict.fromkeys(x))
+demo_int_unique.py	remove duplicate items; deduplicate integers in encounter order; keep first occurrences	list[int]	list[int]	list(dict.fromkeys(x))
+demo_rev.py	reverse the order of strings; flip list; last word first	list[str]	list[str]	x[::-1]
+demo_alpha.py	sort alphabetically; sort strings ascending; alphabetical order	list[str]	list[str]	sorted(x)
+demo_join.py	join words using a delimiter; join with a separator; concatenate entries using a symbol	list[str]	str	'~'.join(x)
+demo_split.py	split at a separator; separate the text on a delimiter; split into fields at a symbol	str	list[str]	x.split('~')
+demo_words.py	split on whitespace; break text into words; tokenize whitespace	str	list[str]	x.split()
+demo_parse.py	parse as integers; convert strings to whole numbers; cast fields to integers	list[str]	list[int]	[int(v) for v in x]
+demo_abs.py	take absolute values; compute magnitudes; discard the sign of every integer	list[int]	list[int]	[abs(v) for v in x]
+demo_scale.py	multiply each integer by a factor; scale every number by a factor; multiply the numbers by	list[int]	list[int]	[v * 103 for v in x]
+demo_offset.py	add to each integer; increase every number by an offset; add an offset to every item	list[int]	list[int]	[v + 103 for v in x]
+demo_divis.py	retain numbers divisible by a divisor; keep multiples of a number; divisible by	list[int]	list[int]	[v for v in x if v % 103 == 0]
+demo_greater.py	keep numbers strictly above a cutoff; retain larger values; greater than	list[int]	list[int]	[v for v in x if v > 103]
+demo_ge.py	keep numbers at least a cutoff; greater than or equal to; no smaller than	list[int]	list[int]	[v for v in x if v >= 103]
+demo_lt.py	keep values below a cutoff; less than a threshold; retain smaller numbers	list[int]	list[int]	[v for v in x if v < 103]
+demo_total.py	calculate the sum; sum the remaining integers; total the values	list[int]	int	sum(x)
+demo_num_count.py	count the items; return the length; number of values	list[int]	int	len(x)
+demo_str_count.py	count the items; return the length; number of entries	list[str]	int	len(x)
+demo_max.py	return the largest integer; find the peak; take the maximum	list[int]	int	max(x,default=0)
+demo_min.py	return the smallest integer; find the minimum; lowest value	list[int]	int	min(x,default=0)
+demo_int_asc.py	sort numbers ascending; order numerically smallest first; low to high	list[int]	list[int]	sorted(x)
+demo_int_desc.py	sort numbers descending; order highest first; high to low	list[int]	list[int]	sorted(x,reverse=True)
+demo_chars.py	strip surrounding whitespace from the text; trim the entire string	str	str	x.strip()
+demo_count_terms.py	count occurrences of each word; build a frequency table of strings; tallies by word	list[str]	dict[str,int]	{v:x.count(v) for v in dict.fromkeys(x)}
