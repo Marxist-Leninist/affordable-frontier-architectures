@@ -1,0 +1,184 @@
+{
+  "legacy": {
+    "stock": {
+      "exact": {
+        "n": 320,
+        "correct": 265,
+        "wrong": 0,
+        "abstained": 55
+      },
+      "number": {
+        "n": 48,
+        "correct": 48,
+        "wrong": 0,
+        "abstained": 0
+      },
+      "missing": {
+        "n": 48,
+        "correct": 48,
+        "wrong": 0,
+        "abstained": 48
+      },
+      "conflict": {
+        "n": 48,
+        "correct": 48,
+        "wrong": 0,
+        "abstained": 48
+      },
+      "lexical": {
+        "n": 48,
+        "correct": 0,
+        "wrong": 0,
+        "abstained": 48
+      }
+    },
+    "corpus": {
+      "exact": {
+        "n": 320,
+        "correct": 265,
+        "wrong": 0,
+        "abstained": 55
+      },
+      "number": {
+        "n": 48,
+        "correct": 48,
+        "wrong": 0,
+        "abstained": 0
+      },
+      "missing": {
+        "n": 48,
+        "correct": 48,
+        "wrong": 0,
+        "abstained": 48
+      },
+      "conflict": {
+        "n": 48,
+        "correct": 48,
+        "wrong": 0,
+        "abstained": 48
+      },
+      "lexical": {
+        "n": 48,
+        "correct": 3,
+        "wrong": 0,
+        "abstained": 45
+      }
+    },
+    "strict": {
+      "exact": {
+        "n": 320,
+        "correct": 265,
+        "wrong": 0,
+        "abstained": 55
+      },
+      "number": {
+        "n": 48,
+        "correct": 48,
+        "wrong": 0,
+        "abstained": 0
+      },
+      "missing": {
+        "n": 48,
+        "correct": 48,
+        "wrong": 0,
+        "abstained": 48
+      },
+      "conflict": {
+        "n": 48,
+        "correct": 48,
+        "wrong": 0,
+        "abstained": 48
+      },
+      "lexical": {
+        "n": 48,
+        "correct": 3,
+        "wrong": 0,
+        "abstained": 45
+      }
+    }
+  },
+  "fresh_diagnostic": {
+    "stock": {
+      "fresh positive": {
+        "n": 6,
+        "correct": 0,
+        "wrong": 1,
+        "abstained": 5
+      },
+      "fresh negative": {
+        "n": 8,
+        "correct": 6,
+        "wrong": 2,
+        "abstained": 6
+      },
+      "fresh nonce": {
+        "n": 5,
+        "correct": 5,
+        "wrong": 0,
+        "abstained": 5
+      }
+    },
+    "corpus": {
+      "fresh positive": {
+        "n": 6,
+        "correct": 3,
+        "wrong": 1,
+        "abstained": 2
+      },
+      "fresh negative": {
+        "n": 8,
+        "correct": 6,
+        "wrong": 2,
+        "abstained": 6
+      },
+      "fresh nonce": {
+        "n": 5,
+        "correct": 5,
+        "wrong": 0,
+        "abstained": 5
+      }
+    },
+    "strict": {
+      "fresh positive": {
+        "n": 6,
+        "correct": 3,
+        "wrong": 0,
+        "abstained": 3
+      },
+      "fresh negative": {
+        "n": 8,
+        "correct": 8,
+        "wrong": 0,
+        "abstained": 8
+      },
+      "fresh nonce": {
+        "n": 5,
+        "correct": 5,
+        "wrong": 0,
+        "abstained": 5
+      }
+    }
+  },
+  "index_definition": "Equal mean accuracy across legacy nonlexical (464), legacy lexical, fresh positive, fresh negative, fresh nonce; diagnostic, not a general intelligence score.",
+  "binding_previous": {
+    "exact_program_configs": 145,
+    "total": 192,
+    "slot_values_correct": 466,
+    "slot_values_total": 640,
+    "positional_baseline_exact": 73
+  },
+  "rank": [
+    [
+      "strict",
+      68.87931034482759
+    ],
+    [
+      "corpus",
+      63.87931034482759
+    ],
+    [
+      "stock",
+      52.62931034482759
+    ]
+  ]
+}
