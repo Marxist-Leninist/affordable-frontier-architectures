@@ -1,0 +1,136 @@
+{
+  "train_dialogues": 2304,
+  "test_dialogues": 720,
+  "update_gate": 0.9931271076202393,
+  "metrics": {
+    "none": {
+      "direct": {
+        "exact": 110,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "late-correction": {
+        "exact": 119,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "missing": {
+        "exact": 120,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "newest": {
+        "exact": 120,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "two-hop": {
+        "exact": 113,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "unrelated": {
+        "exact": 120,
+        "total": 120,
+        "wrong_emitted": 0
+      }
+    },
+    "no_state": {
+      "direct": {
+        "exact": 0,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "late-correction": {
+        "exact": 0,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "missing": {
+        "exact": 120,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "newest": {
+        "exact": 0,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "two-hop": {
+        "exact": 0,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "unrelated": {
+        "exact": 120,
+        "total": 120,
+        "wrong_emitted": 0
+      }
+    },
+    "no_overwrite": {
+      "direct": {
+        "exact": 110,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "late-correction": {
+        "exact": 62,
+        "total": 120,
+        "wrong_emitted": 53
+      },
+      "missing": {
+        "exact": 120,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "newest": {
+        "exact": 54,
+        "total": 120,
+        "wrong_emitted": 66
+      },
+      "two-hop": {
+        "exact": 113,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "unrelated": {
+        "exact": 120,
+        "total": 120,
+        "wrong_emitted": 0
+      }
+    },
+    "one_hop": {
+      "direct": {
+        "exact": 120,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "late-correction": {
+        "exact": 0,
+        "total": 120,
+        "wrong_emitted": 120
+      },
+      "missing": {
+        "exact": 68,
+        "total": 120,
+        "wrong_emitted": 52
+      },
+      "newest": {
+        "exact": 120,
+        "total": 120,
+        "wrong_emitted": 0
+      },
+      "two-hop": {
+        "exact": 0,
+        "total": 120,
+        "wrong_emitted": 120
+      },
+      "unrelated": {
+        "exact": 120,
+        "total": 120,
+        "wrong_emitted": 0
+      }
+    }
+  },
+  "elapsed_s": 12.21
+}

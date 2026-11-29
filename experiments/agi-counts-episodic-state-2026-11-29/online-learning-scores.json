@@ -1,0 +1,11 @@
+{
+  "learned": 45,
+  "untaught": 0,
+  "paraphrases": 48,
+  "unknown_abstained": 8,
+  "unknown_n": 8,
+  "training_rows": 16,
+  "rows_stored_at_inference": 0,
+  "parameters_only": true,
+  "example": "A food made through bacterial fermentation of milk."
+}

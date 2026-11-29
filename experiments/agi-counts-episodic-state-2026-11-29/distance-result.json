@@ -1,0 +1,116 @@
+{
+  "10": {
+    "n": 240,
+    "exact": 230,
+    "without_state": 80,
+    "wrong_emitted": 0,
+    "groups": {
+      "direct": {
+        "exact": 35,
+        "total": 40,
+        "wrong_emitted": 0
+      },
+      "late-correction": {
+        "exact": 39,
+        "total": 40,
+        "wrong_emitted": 0
+      },
+      "missing": {
+        "exact": 40,
+        "total": 40,
+        "wrong_emitted": 0
+      },
+      "newest": {
+        "exact": 40,
+        "total": 40,
+        "wrong_emitted": 0
+      },
+      "two-hop": {
+        "exact": 36,
+        "total": 40,
+        "wrong_emitted": 0
+      },
+      "unrelated": {
+        "exact": 40,
+        "total": 40,
+        "wrong_emitted": 0
+      }
+    }
+  },
+  "64": {
+    "n": 240,
+    "exact": 230,
+    "without_state": 80,
+    "wrong_emitted": 0,
+    "groups": {
+      "direct": {
+        "exact": 33,
+        "total": 40,
+        "wrong_emitted": 0
+      },
+      "late-correction": {
+        "exact": 39,
+        "total": 40,
+        "wrong_emitted": 0
+      },
+      "missing": {
+        "exact": 40,
+        "total": 40,
+        "wrong_emitted": 0
+      },
+      "newest": {
+        "exact": 40,
+        "total": 40,
+        "wrong_emitted": 0
+      },
+      "two-hop": {
+        "exact": 38,
+        "total": 40,
+        "wrong_emitted": 0
+      },
+      "unrelated": {
+        "exact": 40,
+        "total": 40,
+        "wrong_emitted": 0
+      }
+    }
+  },
+  "256": {
+    "n": 120,
+    "exact": 116,
+    "without_state": 40,
+    "wrong_emitted": 0,
+    "groups": {
+      "direct": {
+        "exact": 17,
+        "total": 20,
+        "wrong_emitted": 0
+      },
+      "late-correction": {
+        "exact": 20,
+        "total": 20,
+        "wrong_emitted": 0
+      },
+      "missing": {
+        "exact": 20,
+        "total": 20,
+        "wrong_emitted": 0
+      },
+      "newest": {
+        "exact": 20,
+        "total": 20,
+        "wrong_emitted": 0
+      },
+      "two-hop": {
+        "exact": 19,
+        "total": 20,
+        "wrong_emitted": 0
+      },
+      "unrelated": {
+        "exact": 20,
+        "total": 20,
+        "wrong_emitted": 0
+      }
+    }
+  }
+}

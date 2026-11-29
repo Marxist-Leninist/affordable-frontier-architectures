@@ -1,0 +1,10 @@
+{
+  "events":[
+    ["[x] knows [y]","Mira","Oren"],
+    ["[x] works at [y]","Oren","Quartz"],
+    ["[x] knows [y]","Mira","Farin"],
+    ["[x] works at [y]","Farin","Cedar"]
+  ],
+  "read_cues":["known acquaintance","place of employment"],
+  "subject":"Mira"
+}
